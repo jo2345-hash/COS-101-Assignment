@@ -35,6 +35,29 @@ yoruba_dictionary = {
     'Ẹ ṣé': 'Thank you',
 }
 
+idoma_dictionary = {
+    'Come' : 'Wā'
+    'Eat' : 'Lé'
+    'Go' : 'Nyọ'
+    'Hand' : 'Abọ'
+    'Leg' : 'Ikpo'
+    'House' : 'Ọlẹ/Inù'
+    'Friend' : 'Ọkpa/Òyà'
+    'Day' : 'Ẹnọ' 
+    'Wise' : ''
+    'Mouth' : 'Okonu'
+    'Child' : 'Ọyi'
+    'Word' : 'Ẹla'
+    'Cloth' : 'Ẹpa'
+    'Water' : 'Enyi/Enkpo'
+    'How are you' : 'À gbẹ̀ hìì?'
+    'Good morning' : 'Nma ochi'
+    'Good afternoon' : 'Nma ẹnọ'
+    'Good evening' : 'Nma ọnẹ'
+    'Welcome' : 'Ahinya owa'
+    'Thank you' : 'Ahinya/Anya' 
+}
+
 word = input("Enter a  word to look up its English meaning: ")
 if word in yoruba_dictionary:
     print(f"The English meaning of '{word}' is: {yoruba_dictionary[word]}")
