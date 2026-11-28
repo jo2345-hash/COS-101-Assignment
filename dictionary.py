@@ -44,7 +44,7 @@ idoma_dictionary = {
     'House' : 'Ọlẹ/Inù'
     'Friend' : 'Ọkpa/Òyà'
     'Day' : 'Ẹnọ' 
-    'Wise' : ''
+    'Wise' : 'Jéeyī'
     'Mouth' : 'Okonu'
     'Child' : 'Ọyi'
     'Word' : 'Ẹla'
