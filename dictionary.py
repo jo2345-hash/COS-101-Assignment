@@ -1,109 +1,191 @@
-print("Welcome to the Dictionary!")
-print("You can look up the English meaning of words in other languages.")
-print("Select a language to start:")
-print("1. Yoruba")
-print("2. Igbo")
-print("3. Hausa")
-print("4. Idoma")
-print("5. Edo")
-
-choice = input('Select a language to start(1-5): ')
-
-
-     
-
+print("=" * 45)
+print("NIGERIAN LANGUAGES DICTIONARY")
+print("=" * 45)
+print("Translate words between English and Nigerian languages.")
+#1. YORUBA DICTIONARY 
 yoruba_dictionary = {
-    'wa': 'Come',
-    'jẹ': 'Eat',
-    'lọ': 'Go',
-    'Ọwọ́': 'Hand',
-    'Ẹsẹ̀': 'Leg',
-    'Ilé': 'House',
-    'ọrẹ': 'Friend',
-    'ọjọ': 'Day',
-    'ọjọ́gbọn': 'Wise',
-    'Enu': 'Mouth',
-    'Ọmọ': 'Child',
-    'Ọ̀rọ̀': 'Word',
-    'Aṣọ': 'Cloth',
-    'Omi': 'Water',
-    'Báwo ni?': 'How are you?',
-    'Ẹ káàárọ̀': 'Good morning',
-    'Ẹ káàsán': 'Good afternoon',
-    'Ẹ káalẹ́': 'Good evening',
-    'Ẹ káàbọ̀': 'Welcome',
-    'Ẹ ṣé': 'Thank you',
-}
-
-idoma_dictionary = {
-    'Come' : 'Wā'
-    'Eat' : 'Lé'
-    'Go' : 'Nyọ'
-    'Hand' : 'Abọ'
-    'Leg' : 'Ikpo'
-    'House' : 'Ọlẹ/Inù'
-    'Friend' : 'Ọkpa/Òyà'
-    'Day' : 'Ẹnọ' 
-    'Wise' : 'Jéeyī'
-    'Mouth' : 'Okonu'
-    'Child' : 'Ọyi'
-    'Word' : 'Ẹla'
-    'Cloth' : 'Ẹpa'
-    'Water' : 'Enyi/Enkpo'
-    'How are you' : 'À gbẹ̀ hìì?'
-    'Good morning' : 'Nma ochi'
-    'Good afternoon' : 'Nma ẹnọ'
-    'Good evening' : 'Nma ọnẹ'
-    'Welcome' : 'Ahinya owa'
-    'Thank you' : 'Ahinya/Anya' 
+    "Come": "wa",
+    "Eat": "jẹ",
+    "Go": "lọ",
+    "Hand":"Ọwọ́",
+    "Leg": "Ẹsẹ̀",
+    "House": "Ilé",
+    "Friend": "ọrẹ",
+    "Day ": "ọjọ́",
+    "Wise": "ọjọ́ gbọn",
+    "Mouth": "Ẹnu",
+    "Child": "Ọmọ",
+    "Word": "Ọ̀rọ̀",
+    "Cloth": "Aṣọ",
+    "Water": "Omi",
+    "How are you?": "Báwo ni?",
+    "Good morning": "Ẹ káàárọ̀",
+    "Good afternoon": "Ẹ káàsán",
+    "Good evening": "Ẹ káalẹ́",
+    "Welcome": "Ẹ káàbọ̀",
+    "Thank you": "Ẹ ṣé"
 }
 
 
+#2. IGBO DICTIONARY 
 igbo_dictionary = {
-    "come" : "Bia",
-    "Eat" : "Rie",
-    "Go" : "Gaa",
-    "Hand" : "Aka",
-    "leg" : "Ükwụ",
-    "House" : "Ụlọ",
-    "Friend" : "Enyi",
-    "Day"  : "Ụbọchị",
-    "Wise"  : "Amamihe",
-    "Mouth" : "Ọnụ",
-    "Child" : "Nwa",
-    "Word" : "Okwu",
-    "Cloth" : "Uwe",
-    "Water" : "Mmiri",
-    "How are you" : "Kedu ka ị mere",
-    "Good morning" : "Ụtụtụ ọma",
-    "Good afternoon" : "Ehihie ọma",
-    "Good evening" : "Mgbede ọma",
-    "Welcome" : "Nnọọ",
-    "Thank you" : "Daalụ",
+    "come": "Bịa",
+    "eat": "Rie",
+    "go": "Gaa",
+    "hand": "Aka",
+    "leg": "Ụkwụ",
+    "house": "Ụlọ",
+    "friend": "Enyi",
+    "day": "Ụbọchị",
+    "wise": "Amamihe",
+    "mouth": "Ọnụ",
+    "child": "Nwa",
+    "word": "Okwu",
+    "cloth": "Uwe",
+    "water": "Mmiri",
+    "how are you?": "Kedu ka ị mere?",
+    "good morning": "Ụtụtụ ọma",
+    "good afternoon": "Ehihie ọma",
+    "good evening": "Mgbede ọma",
+    "welcome": "Nnọọ",
+    "thank you": "Daalụ"
 }
 
-word = input("Enter a  word to look up its English meaning: ")
-if word in yoruba_dictionary:
-    print(f"The English meaning of '{word}' is: {yoruba_dictionary[word]}")
-else:
-    print(f"Sorry, '{word}' not found in the dictionary.")
 
-if choice == '1':
-    print("You have selected Yoruba.")
-    print(f"Yoruba Dictionary: {yoruba_dictionary}")
+#3. HAUSA DICTIONARY
+hausa_dictionary = {
+    "come": "Zo",
+    "eat": "Ci",
+    "go": "Tafi",
+    "hand": "Hannu",
+    "leg": "Kafa",
+    "house": "Gida",
+    "friend": "Aboki",
+    "day": "Rana",
+    "wise": "Mai hikima",
+    "mouth": "Baki",
+    "child": "Yaro",
+    "word": "Kalma",
+    "cloth": "Tufafi",
+    "water": "Ruwa",
+    "how are you?": "Yaya kake?",
+    "good morning": "Ina kwana",
+    "good afternoon": "Barka da rana",
+    "good evening": "Barka da yamma",
+    "welcome": "Sannu da zuwa",
+    "thank you": "Na gode"
+}
 
-elif choice == '2':
-    print('You have selected Igbo.')
-    print(f'Igbo Dictionary: {igbo_dictionary}')
 
-elif choice == '3':
-    print('You have selected Hausa.')
-    print(f'Hausa Dictionary: {hausa_dictionary}')
+#4. IDOMA DICTIONARY 
+idoma_dictionary = {
+    "come": "Wā",
+    "eat": "Lé",
+    "go": "Nyọ",
+    "hand": "Abọ",
+    "leg": "Ikpo",
+    "house": "Ọlẹ/Inù",
+    "friend": "Ọkpa/Òyà",
+    "day": "Ẹnọ",
+    "wise": "Jéeyī",
+    "mouth": "Okonu",
+    "child": "Ọyi",
+    "word": "Ẹla",
+    "cloth": "Ẹpa",
+    "water": "Enyi/Enkpo",
+    "how are you?": "À gbẹ̀ hìì?",
+    "good morning": "Nma ochi",
+    "good afternoon": "Nma ẹnọ",
+    "good evening": "Nma ọnẹ",
+    "welcome": "Ahinya owa",
+    "thank you": "Ahinya/Anya"
+}
 
-elif choice == '4':
-    print('You have selected Idoma.')
-    print(f'Idoma Dictionary: {idoma_dictionary}')
 
-elif choice == '5':
-    print('You have selected Edo.')
-    print(f'Edo Dictionary: {edo_dictionary}')
+#5. EDO DICTIONARY 
+edo_dictionary = {
+    "come": "Wá",
+    "eat": "Ríẹ̀",
+    "go": "Lọ",
+    "hand": "Ọ́ wọ́ ",
+    "leg": "Ẹ̀sẹ̀",
+    "house": "Ụ̀lọ",
+    "friend": "Ọ̀rẹ́ ",
+    "day": "Ẹ̀nẹ̀",
+    "wise": "Ọ̀gbọ́ n",
+    "mouth": "Ọ̀nọ̀",
+    "child": "Ọmọ",
+    "word": "Ẹ̀rọ̀",
+    "cloth": "Ẹ̀kpà",
+    "water": "Amẹn",
+    "how are you?": "Kóyo?",
+    "good morning": "Ọ̀bọ̀khìàn",
+    "good afternoon": "Ọ̀bọ̀khìàn",
+    "good evening": "Ọ̀bọ̀khìàn",
+    "welcome": "Kóyo",
+    "thank you": "Ọ̀sẹ̀"
+}
+
+
+#LANGUAGE SELECTION
+languages = {
+"1": ("Yoruba", yoruba_dictionary),
+"2": ("Igbo", igbo_dictionary),
+"3": ("Hausa", hausa_dictionary),
+"4": ("Idoma", idoma_dictionary),
+"5": ("Edo", edo_dictionary)
+}
+while True:
+    print("SELECT A LANGUAGE")
+    print("1. Yoruba")
+    print("2. Igbo")
+    print("3. Hausa")
+    print("4. Idoma")
+    print("5. Edo")
+    print("6. Exit")
+
+    choice = input("\nSelect a language (1-6): ").strip()
+  
+
+    if choice not in languages:
+        print("\nInvalid selection! Please select a number from 1 to 6.")
+        print("\n" + "-" * 45)
+        continue
+
+    language, dictionary = languages[choice]
+    print(f"\nYou have selected {language}.")
+
+    if choice == "1":
+        word = input("Enter a Yoruba word to find its English meaning: ").strip()
+
+        # Case-insensitive Yoruba lookup, ignoring surrounding spaces in keys.
+        result = next(
+            (
+                meaning
+                for key, meaning in dictionary.items()
+                if key.strip().casefold() == word.casefold()
+            ),
+            None
+        )
+
+        if result is not None:
+            print(f"\nThe English meaning of '{word}' is: {result}")
+        else:
+            print(f"\nSorry, '{word}' was not found.")
+    else:
+        word = input("Enter an English word to translate: ").strip().casefold()
+        result = next(
+            (
+                translation
+                for english_word, translation in dictionary.items()
+                if english_word.casefold() == word
+            ),
+            None
+        )
+
+        if result is not None:
+            print(f"\nThe {language} translation of '{word}' is: {result}")
+        else:
+            print(f"\nSorry, '{word}' was not found.")
+
+    print("\n" + "-" * 45)
