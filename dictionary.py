@@ -27,29 +27,8 @@ yoruba_dictionary = {
 }
 
 
-#2. IGBO DICTIONARY
-igbo_dictionary = {
-    "come": "Bịa",
-    "eat": "Rie",
-    "go": "Gaa",
-    "hand": "Aka",
-    "leg": "Ụkwụ",
-    "house": "Ụlọ",
-    "friend": "Enyi",
-    "day": "Ụbọchị",
-    "wise": "Amamihe",
-    "mouth": "Ọnụ",
-    "child": "Nwa",
-    "word": "Okwu",
-    "cloth": "Uwe",
-    "water": "Mmiri",
-    "how are you?": "Kedu ka ị mere?",
-    "good morning": "Ụtụtụ ọma",
-    "good afternoon": "Ehihie ọma",
-    "good evening": "Mgbede ọma",
-    "welcome": "Nnọọ",
-    "thank you": "Daalụ"
-}
+
+
 
 
 #3. HAUSA DICTIONARY
