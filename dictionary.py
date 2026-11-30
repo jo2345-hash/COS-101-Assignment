@@ -27,7 +27,7 @@ yoruba_dictionary = {
 }
 
 
-#2. IGBO DICTIONARY 
+#2. IGBO DICTIONARY
 igbo_dictionary = {
     "come": "Bịa",
     "eat": "Rie",
