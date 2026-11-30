@@ -1,2 +1,8 @@
 # COS 101 Assignment
 
+# Names of Group Members
+# 1. JOSHUA JOEL - BHU/26/04/09/0040
+# 2. BRANDO EMMANUEL - BHU/26/04/10/0012
+# 3. LAWRENCE DOMINION - BHU/26/04/09/0031
+# 4.
+# 5. 
